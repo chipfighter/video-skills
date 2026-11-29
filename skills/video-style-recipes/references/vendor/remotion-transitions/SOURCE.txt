@@ -1,0 +1,9 @@
+source: https://github.com/Ashad001/remotion-transitions
+commit: 2bf1588
+
+local changes - re-apply after every update:
+- 2026-11-24: removed `version: 1.0.0` from the frontmatter.
+- 2026-11-29: no longer a standalone skill. Moved from skills/remotion-transitions to
+  skills/video-style-recipes/references/vendor/remotion-transitions, and SKILL.md renamed to REFERENCE.md
+  (Codex scans nested folders for SKILL.md; the Remotion router uses the same naming for its nested copies).
+  video-style-recipes/references/transitions.md links here. Content otherwise unchanged.

@@ -1,0 +1,19 @@
+source: https://github.com/haidrrrry/claude-remotion-skill (folder remotion-motion-graphics)
+commit: 1dcbe5e
+
+local changes (2026-11-24) - re-apply after every update:
+- SKILL.md description: narrowed. It no longer claims "EVERY time the user wants to create a video";
+  it triggers when the user names it or asks for Remotion motion graphics, and says its style is one style among many.
+- SKILL.md: "Non-negotiable rules (apply to EVERY composition)" became "This skill's style rules (when this style is chosen)",
+  with a note on which rules are general craft (1, 3, 4, 8, 9, 10, OffthreadVideo) and which belong to this look (2, 5, Ken Burns, 7).
+- SKILL.md Step 1: removed "refactor violations of the rules above before adding features"; it now keeps the project's existing look.
+- references/design-rules.md: the PRE-DELIVERY CHECKLIST heading says its style items apply only when this style was chosen.
+- The look itself is summarized as the video-style-recipes recipe card dark-tech-grain.
+Originals: ~\.claude\skill-backups\2026-11-24_style-choice\video-skills\skills\remotion-motion-graphics\
+
+local changes (2026-11-29):
+- No longer a standalone skill. Moved from skills/remotion-motion-graphics to
+  skills/video-style-recipes/references/vendor/remotion-motion-graphics, and SKILL.md renamed to REFERENCE.md
+  (Codex scans nested folders for SKILL.md). The recipe card dark-tech-grain links here for the full rules,
+  motion patterns and assets/theme.ts.
+Snapshot before this move: ~\.claude\skill-backups\2026-11-29_165634_consolidation-before\
