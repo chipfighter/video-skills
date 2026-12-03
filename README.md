@@ -6,9 +6,9 @@
 
 </div>
 
-用 Remotion 写代码做短视频、片头、MV 和口播包装时用的技能：先拆参考片，量出它的剪辑节奏和动作手感；再照配方卡做，最后用脚本自检。
+用 Remotion 写代码做短视频、片头、MV 和口播包装时用的技能：从内容定本片的视觉方向和粗时间轴，按需查实测拆出的案例参考，最后用脚本和抽帧自检。
 
-<sub>Skills for short videos, title sequences and MV packaging written in code with Remotion: measure a reference, build from a recipe card, then check the cut with scripts.</sub>
+<sub>Skills for short videos, title sequences and MV packaging written in code with Remotion: set the visual direction and rough timeline from the content, consult measured case references on demand, then check the cut with scripts.</sub>
 
 <a id="skills"></a>
 
@@ -18,8 +18,8 @@
 <tr>
 <td width="96" align="center"><img src="assets/frames/video-style-recipes.svg" width="84" alt=""></td>
 <td><a href="skills/video-style-recipes/SKILL.md"><b>video-style-recipes</b></a> · 配方<br>
-用代码做一整条有风格的短视频时的总入口：先定这次的气质，选配方卡（多数从优秀作品实测拆出），再定剪辑密度、动作快慢、文字、转场和声音，最后自检。<br>
-<sub>The entry point for a stylized video in code: pick a mood, choose a recipe card measured from strong work, set pacing, motion, type, transitions and sound, then self-check.</sub></td>
+用代码做一整条有风格的短视频时的总入口：先从内容定本片的视觉方向与粗时间轴，按需查实测案例参考，再细化分镜、动作、文字、转场和声音，最后自检。<br>
+<sub>The entry point for a stylized video in code: set the visual direction and rough timeline from the content, consult measured case references on demand, refine storyboard, motion, type, transitions and sound, then self-check.</sub></td>
 </tr>
 <tr>
 <td width="96" align="center"><img src="assets/frames/video-reference-breakdown.svg" width="84" alt=""></td>
@@ -78,7 +78,7 @@ video-style-recipes 要量节奏和动作手感时会用 video-reference-breakdo
 - `01` [aigc-skills](https://github.com/chipfighter/aigc-skills) — 把 AI 生图生视频，变成可以导演的事 · 9 个技能
 - `02` **video-skills**（这里）— 用代码做有风格的短视频 · 2 个技能
 - `03` [design-skills](https://github.com/chipfighter/design-skills) — 界面和标志，先定方向再动手 · 2 个技能
-- `04` [workflow-skills](https://github.com/chipfighter/workflow-skills) — 让下一个 AI 会话接得住 · 2 个技能
+- `04` [coding-skills](https://github.com/chipfighter/coding-skills) — 让编程 agent 守住工程的基本功 · 6 个技能
 
 ## 许可 · License
 
